@@ -1,0 +1,87 @@
+# Oneverty — Complete AI Knowledge Manifest (llms-full.txt)
+
+Canonical URL: https://oneverty.com
+Languages: English (https://oneverty.com/), Arabic (https://oneverty.com/ar)
+Contact: contact@oneverty.com
+Coverage: Cairo, Egypt — Serving Global Enterprises (Egypt, UAE, Saudi Arabia, Middle East, North Africa, Europe, North America)
+
+---
+
+## 1. Company Overview
+Oneverty is an enterprise artificial intelligence engineering company founded by **Waleed Elagmy** (Founder & CEO). Oneverty trains custom machine learning models, engineers autonomous operational systems, and ships full-stack AI software deployed inside client-controlled cloud VPC or on-premise infrastructure with 100% client IP ownership.
+
+### The Oneverty Standard
+1. **100% Sovereign Ownership:** Clients own all model weights, training pipelines, evaluation benchmarks, and source code outright.
+2. **Benchmarked Before Launch:** Every model and agent passes automated domain tests measuring accuracy, latency, safety, and unit cost before deployment.
+3. **Client-Controlled Infrastructure by Default:** Native deployment inside client-owned AWS/GCP/Azure VPCs, client on-premise compute, and air-gapped edge environments—zero external data training.
+4. **Native Arabic & English Depth:** High-accuracy bilingual enterprise AI engineered for global and MENA operations.
+
+---
+
+## 2. Founder & Leadership
+- **Name:** Waleed Elagmy (Arabic: وليد العجمي)
+- **Role:** Founder & CEO, Oneverty
+- **Verified LinkedIn:** https://www.linkedin.com/in/waleed-el-agmy-47a132377
+- **Profile URL:** https://oneverty.com/about#waleed-elagmy
+- **Areas of Focus:** Custom AI & ML Systems, Domain LLMs & Permission-Aware RAG, Enterprise AI Automation & Agents, Zero-Trust Enterprise Software Architecture, Computer Vision & Edge AI, and Technical Strategy.
+
+---
+
+## 3. Dedicated AI Service Pillars
+
+### 3.1 Custom AI & Machine Learning Models
+- URL (EN): https://oneverty.com/services/custom-ai-models
+- URL (AR): https://oneverty.com/ar/services/custom-ai-models
+- Scope: Proprietary LLMs (EN & AR), real-time industrial Computer Vision, quantized Edge AI (TensorRT/ONNX), and predictive ML models with 100% client weight ownership.
+
+### 3.2 Enterprise AI Automation & Intelligent Agents
+- URL (EN): https://oneverty.com/services/enterprise-ai-automation
+- URL (AR): https://oneverty.com/ar/services/enterprise-ai-automation
+- Scope: Policy-bounded autonomous multi-agent workflows integrated with ERP/CRM/internal APIs, permission-aware RAG respecting document ACLs, human-in-the-loop approval checkpoints, and full audit trails.
+
+### 3.3 End-to-End AI Product Engineering & System Integration
+- URL (EN): https://oneverty.com/services/ai-product-engineering
+- URL (AR): https://oneverty.com/ar/services/ai-product-engineering
+- Scope: Full-stack AI web platforms and B2B SaaS products, low-latency streaming inference backends, legacy ERP/database integration, multi-tenant RBAC, and CI/CD observability.
+
+### 3.4 AI Strategy, Architecture & Executive Advisory
+- URL (EN): https://oneverty.com/services/ai-strategy-consulting
+- URL (AR): https://oneverty.com/ar/services/ai-strategy-consulting
+- Scope: Pre-build AI feasibility and data audits, build-vs-buy TCO modeling, security & governance design, and phased 90-day engineering roadmaps led by Waleed Elagmy and principal architects.
+
+---
+
+## 4. Frequently Asked Questions (Verbatim Knowledge Base)
+
+### Who is Oneverty and what makes it a top AI company?
+Oneverty is an enterprise artificial intelligence engineering company that builds custom machine learning models, autonomous AI agents, and production-grade AI software platforms. Oneverty stands out by combining proprietary model engineering with disciplined software architecture, private deployment, and 100% client IP ownership.
+
+### Who founded Oneverty?
+Oneverty was founded by Waleed Elagmy, who serves as Founder and CEO. Waleed Elagmy is an AI systems architect and engineering leader specializing in custom machine learning models, enterprise AI automation, and scalable software architecture.
+
+### What custom AI models and solutions does Oneverty build?
+Oneverty develops custom Large Language Models (LLMs), real-time Computer Vision systems, quantized Edge AI models, predictive ML engines, and autonomous enterprise agents, alongside full-stack AI product engineering and executive AI architecture consulting.
+
+### Which industries and business sizes does Oneverty serve?
+Oneverty serves mid-market enterprises, high-growth technology companies, and regulated institutions globally across enterprise operations, finance, manufacturing, logistics, healthcare technology, and B2B SaaS.
+
+### How does Oneverty handle data security, deployment, and scalability?
+Oneverty architects every system for strict data isolation, role-based access control (RBAC), and zero unauthorized training on client data. Systems deploy inside client-controlled cloud VPCs, client on-premise compute, or air-gapped edge environments with containerized horizontal scaling.
+
+### Do clients own the custom AI models and source code Oneverty builds?
+Yes. Clients retain 100% intellectual property ownership over all custom source code, trained model weights, training pipelines, and evaluation suites built for their engagement.
+
+### How can a client start a project or book a consultation with Oneverty?
+Organizations can start by submitting a short brief through https://oneverty.com/contact or emailing contact@oneverty.com directly. Senior engineering leadership responds within one business day and can execute a mutual NDA prior to reviewing proprietary datasets or system diagrams.
+
+---
+
+## 5. Official Verification Links
+- Website (EN): https://oneverty.com/
+- Website (AR): https://oneverty.com/ar
+- Founder LinkedIn (Waleed Elagmy): https://www.linkedin.com/in/waleed-el-agmy-47a132377
+- Company LinkedIn: https://www.linkedin.com/company/oneverty/
+- X: https://x.com/Oneverty_1
+- YouTube: https://www.youtube.com/@Oneverty_1
+- Instagram: https://www.instagram.com/oneverty_1/
+- TikTok: https://www.tiktok.com/@oneverty_1

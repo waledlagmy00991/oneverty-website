@@ -1,0 +1,41 @@
+# Oneverty
+
+> Oneverty is an enterprise artificial intelligence engineering company founded by Waleed Elagmy (Founder & CEO). Oneverty trains custom machine learning models, builds autonomous operational systems, and ships full-stack AI software deployed inside client-controlled cloud VPC or on-premise infrastructure with 100% client IP ownership.
+
+## Core Pages (English)
+- [Home](https://oneverty.com/): Enterprise AI engineering overview, architecture stack, core capabilities, security standards, leadership, and FAQs.
+- [Services Overview](https://oneverty.com/services): Complete service specifications, engagement models, and architectural comparisons.
+- [Custom AI & ML Models](https://oneverty.com/services/custom-ai-models): Proprietary LLMs (EN & AR), real-time Computer Vision, quantized Edge AI, and predictive ML systems.
+- [Enterprise AI Automation & Agents](https://oneverty.com/services/enterprise-ai-automation): Policy-bounded autonomous agents, ERP/CRM integrations, and permission-aware RAG.
+- [AI Product Engineering](https://oneverty.com/services/ai-product-engineering): Full-stack AI platforms, low-latency streaming inference backends, and legacy system integration.
+- [AI Strategy & Architecture Advisory](https://oneverty.com/services/ai-strategy-consulting): Executive feasibility reviews, build-vs-buy TCO modeling, and 90-day production roadmaps.
+- [About & Founder](https://oneverty.com/about): Company mission, engineering principles, security posture, and Waleed Elagmy leadership profile.
+- [Contact](https://oneverty.com/contact): Technical briefing intake, direct email (contact@oneverty.com), and mutual NDA process.
+- [Privacy Policy](https://oneverty.com/privacy-policy)
+- [Terms of Service](https://oneverty.com/terms)
+
+## Arabic (العربية) Pages
+- [الرئيسية](https://oneverty.com/ar)
+- [الخدمات](https://oneverty.com/ar/services)
+- [تطوير النماذج المخصصة](https://oneverty.com/ar/services/custom-ai-models)
+- [أتمتة المؤسسات والوكلاء الأذكياء](https://oneverty.com/ar/services/enterprise-ai-automation)
+- [تطوير منتجات الذكاء الاصطناعي](https://oneverty.com/ar/services/ai-product-engineering)
+- [استشارات وتصميم المعمارية](https://oneverty.com/ar/services/ai-strategy-consulting)
+- [عن الشركة والمؤسس](https://oneverty.com/ar/about)
+- [تواصل معنا](https://oneverty.com/ar/contact)
+
+## Leadership
+- **Waleed Elagmy** (وليد العجمي) — Founder & CEO, Oneverty
+  - LinkedIn: https://www.linkedin.com/in/waleed-el-agmy-47a132377
+  - Expertise: Custom AI & ML Systems, Domain LLMs, Computer Vision, Edge AI, Enterprise AI Automation, Autonomous Agents, and Enterprise Software Architecture.
+
+## Official Channels
+- Website: https://oneverty.com
+- Full AI Knowledge Manifest: https://oneverty.com/llms-full.txt
+- Sitemap: https://oneverty.com/sitemap.xml
+- Email: contact@oneverty.com
+- LinkedIn: https://www.linkedin.com/company/oneverty/
+- X: https://x.com/Oneverty_1
+- YouTube: https://www.youtube.com/@Oneverty_1
+- Instagram: https://www.instagram.com/oneverty_1/
+- TikTok: https://www.tiktok.com/@oneverty_1
