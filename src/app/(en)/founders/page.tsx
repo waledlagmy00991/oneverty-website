@@ -7,7 +7,7 @@ import { FoundersView } from '@/components/views/FoundersView';
 export const metadata: Metadata = buildPageMetadata({
   routeKey: 'founders',
   locale: 'en',
-  title: 'Oneverty Founder — Waleed Elagmy | Oneverty',
+  title: 'Waleed Elagmy (وليد العجمي) — Founder & CEO of Oneverty',
   description:
     'Waleed Elagmy (وليد العجمي) is the Founder & CEO of Oneverty, the enterprise AI engineering company specializing in custom AI models, autonomous agents, and AI product engineering.',
   image: {

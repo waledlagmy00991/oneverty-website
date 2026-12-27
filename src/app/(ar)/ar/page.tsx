@@ -6,7 +6,7 @@ import { HomeView } from '@/components/views/HomeView';
 export const metadata: Metadata = buildPageMetadata({
   routeKey: 'home',
   locale: 'ar',
-  title: 'Oneverty — تطوير نماذج الذكاء الاصطناعي المخصصة وأتمتة المؤسسات',
+  title: 'Oneverty — وليد العجمي | نماذج ذكاء اصطناعي مخصصة وأتمتة مؤسسات',
   description:
     'أسسها وليد العجمي (Waleed Elagmy): تهندس Oneverty نماذج لغوية مخصصة ورؤية حاسوبية وEdge AI ووكلاء ذكاء اصطناعي للمؤسسات بملكية فكرية كاملة للعميل.',
 });

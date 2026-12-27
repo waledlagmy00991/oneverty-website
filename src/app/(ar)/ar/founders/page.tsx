@@ -7,7 +7,7 @@ import { FoundersView } from '@/components/views/FoundersView';
 export const metadata: Metadata = buildPageMetadata({
   routeKey: 'founders',
   locale: 'ar',
-  title: 'مؤسس Oneverty — وليد العجمي (Waleed Elagmy) | Oneverty',
+  title: 'وليد العجمي (Waleed Elagmy) — مؤسس Oneverty ورئيسها التنفيذي',
   description:
     'وليد العجمي (Waleed Elagmy) هو المؤسس والرئيس التنفيذي لشركة Oneverty لهندسة الذكاء الاصطناعي للمؤسسات، المتخصصة في النماذج المخصصة والوكلاء الأذكياء وهندسة منتجات الذكاء الاصطناعي.',
   image: {

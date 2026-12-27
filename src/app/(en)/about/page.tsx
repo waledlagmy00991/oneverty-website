@@ -7,7 +7,7 @@ import { AboutView } from '@/components/views/AboutView';
 export const metadata: Metadata = buildPageMetadata({
   routeKey: 'about',
   locale: 'en',
-  title: `${enContent.aboutPage.title} | Oneverty`,
+  title: enContent.aboutPage.title,
   description: enContent.aboutPage.description,
 });
 

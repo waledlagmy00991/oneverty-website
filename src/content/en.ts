@@ -667,7 +667,7 @@ export const enContent: SiteContent = {
     secondaryCta: 'Explore capabilities',
   },
   aboutPage: {
-    title: 'About Oneverty & Founder Waleed Elagmy',
+    title: 'About Oneverty — Enterprise AI Company Founded by Waleed Elagmy',
     description:
       'Learn about Oneverty, an enterprise AI engineering company founded by Waleed Elagmy (Founder & CEO), building custom AI models, autonomous agents, and private production platforms.',
     h1: 'We engineer enterprise AI that holds up in the real world.',
@@ -758,7 +758,7 @@ export const enContent: SiteContent = {
     startProjectCta: 'Discuss this capability with engineering',
   },
   contactPage: {
-    title: 'Contact Oneverty — Schedule a Technical Call',
+    title: 'Contact Oneverty — Talk to Waleed Elagmy’s AI Engineering Team',
     description:
       'Contact Oneverty and founder Waleed Elagmy’s engineering team to discuss custom AI models, enterprise AI agents, product engineering, or AI architecture advisory.',
     h1: 'Start a conversation with our engineering team.',
