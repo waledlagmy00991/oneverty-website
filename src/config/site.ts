@@ -81,6 +81,7 @@ export const SITE_CONFIG = {
     photoPath: '/images/youssef-magdy-el-nagar-%D9%8A%D9%88%D8%B3%D9%81-%D9%85%D8%AC%D8%AF%D9%8A-%D8%A7%D9%84%D9%86%D8%AC%D8%A7%D8%B1-oneverty-co-founder.jpg',
     photoWidth: 1728,
     photoHeight: 2258,
+    linkedin: 'https://www.linkedin.com/in/youssef-magdi-37b547413',
     knowsAbout: [
       'Artificial Intelligence',
       'Enterprise AI Systems',

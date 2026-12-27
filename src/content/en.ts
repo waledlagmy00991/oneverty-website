@@ -622,7 +622,7 @@ export const enContent: SiteContent = {
       'Enterprise Software Engineering',
       'Technical Leadership',
     ],
-    linkedinCta: 'Oneverty on LinkedIn',
+    linkedinCta: 'Youssef Magdy El Nagar on LinkedIn',
     aboutPageCta: 'About Oneverty & leadership',
   },
   faq: {

@@ -53,7 +53,7 @@ export function CoFounderSpotlight({ locale, content }: CoFounderSpotlightProps)
                   <p className="text-sm text-[#64748B]">{role}</p>
                 </div>
                 <a
-                  href={SITE_CONFIG.social.linkedin}
+                  href={SITE_CONFIG.coFounder.linkedin}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex min-h-[40px] items-center gap-1.5 rounded-full border border-[#E2E8F0] bg-[#FFFFFF] px-4 py-2 text-xs font-medium text-[#0F172A] transition-colors hover:border-[#0052FF] hover:text-[#0052FF]"
@@ -94,7 +94,7 @@ export function CoFounderSpotlight({ locale, content }: CoFounderSpotlightProps)
 
             <div className="mt-9 flex flex-wrap items-center gap-6">
               <a
-                href={SITE_CONFIG.social.linkedin}
+                href={SITE_CONFIG.coFounder.linkedin}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex min-h-[44px] items-center gap-1.5 rounded-full bg-[#0052FF] px-6 py-2.5 text-sm font-semibold text-[#FFFFFF] transition-colors hover:bg-[#0041CC]"

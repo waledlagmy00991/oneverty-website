@@ -135,6 +135,7 @@ export function buildCoreEntityGraph(locale: Locale, services: ServiceItem[]) {
           about: { '@id': SCHEMA_IDS.coFounder },
         },
         url: `${getAbsoluteUrl(getLocalizedPath('founders', locale))}#youssef-magdy-el-nagar`,
+        sameAs: [SITE_CONFIG.coFounder.linkedin],
         worksFor: { '@id': SCHEMA_IDS.organization },
         knowsAbout: SITE_CONFIG.coFounder.knowsAbout,
       },

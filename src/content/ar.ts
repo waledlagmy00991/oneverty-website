@@ -620,7 +620,7 @@ export const arContent: SiteContent = {
       'هندسة برمجيات المؤسسات',
       'القيادة التقنية',
     ],
-    linkedinCta: 'Oneverty على LinkedIn',
+    linkedinCta: 'يوسف مجدي النجار على LinkedIn',
     aboutPageCta: 'عن Oneverty والقيادة',
   },
   faq: {
