@@ -2,7 +2,6 @@ import React from 'react';
 import { getLocalizedPath, type Locale } from '@/config/site';
 import { getContent } from '@/content';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
-import { FounderSpotlight } from '@/components/FounderSpotlight';
 import { CtaBand } from '@/components/CtaBand';
 import { SovereigntyVpcVisual } from '@/components/visuals/CapabilityVisuals';
 
@@ -66,8 +65,6 @@ export function AboutView({ locale }: AboutViewProps) {
           </div>
         </div>
       </section>
-
-      <FounderSpotlight locale={locale} content={content.founder} showAboutLink={false} />
 
       <section
         aria-labelledby="principles-heading"

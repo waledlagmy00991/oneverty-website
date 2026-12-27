@@ -9,7 +9,8 @@
 - [Enterprise AI Automation & Agents](https://oneverty.com/services/enterprise-ai-automation): Policy-bounded autonomous agents, ERP/CRM integrations, and permission-aware RAG.
 - [AI Product Engineering](https://oneverty.com/services/ai-product-engineering): Full-stack AI platforms, low-latency streaming inference backends, and legacy system integration.
 - [AI Strategy & Architecture Advisory](https://oneverty.com/services/ai-strategy-consulting): Executive feasibility reviews, build-vs-buy TCO modeling, and 90-day production roadmaps.
-- [About & Founder](https://oneverty.com/about): Company mission, engineering principles, security posture, and Waleed Elagmy leadership profile.
+- [About Oneverty](https://oneverty.com/about): Company mission, engineering principles, and security posture.
+- [Oneverty Founder — Waleed Elagmy](https://oneverty.com/founders): Official profile and photo of Waleed Elagmy, Founder & CEO of Oneverty.
 - [Contact](https://oneverty.com/contact): Technical briefing intake, direct email (contact@oneverty.com), and mutual NDA process.
 - [Privacy Policy](https://oneverty.com/privacy-policy)
 - [Terms of Service](https://oneverty.com/terms)
@@ -21,7 +22,8 @@
 - [أتمتة المؤسسات والوكلاء الأذكياء](https://oneverty.com/ar/services/enterprise-ai-automation)
 - [تطوير منتجات الذكاء الاصطناعي](https://oneverty.com/ar/services/ai-product-engineering)
 - [استشارات وتصميم المعمارية](https://oneverty.com/ar/services/ai-strategy-consulting)
-- [عن الشركة والمؤسس](https://oneverty.com/ar/about)
+- [عن شركة Oneverty](https://oneverty.com/ar/about)
+- [مؤسس Oneverty — وليد العجمي](https://oneverty.com/ar/founders)
 - [تواصل معنا](https://oneverty.com/ar/contact)
 
 ## Leadership

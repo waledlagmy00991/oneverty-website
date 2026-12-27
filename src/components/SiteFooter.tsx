@@ -50,7 +50,7 @@ export function SiteFooter({ locale, content }: SiteFooterProps) {
             >
               <Image
                 src="/images/oneverty-mark.png"
-                alt=""
+                alt={isAr ? 'شعار Oneverty الرسمي' : 'Oneverty official logo'}
                 width={439}
                 height={236}
                 className="h-11 w-auto object-contain sm:h-12"
@@ -84,7 +84,7 @@ export function SiteFooter({ locale, content }: SiteFooterProps) {
                 </li>
                 <li>
                   <Link
-                    href={`${getLocalizedPath('about', locale)}#waleed-elagmy`}
+                    href={`${getLocalizedPath('founders', locale)}#waleed-elagmy`}
                     className="text-[#E2E8F0] transition-colors hover:text-[#00D2FF]"
                   >
                     {isAr ? 'وليد العجمي' : 'Leadership'}

@@ -39,11 +39,17 @@ export function buildCoreEntityGraph(locale: Locale, services: ServiceItem[]) {
         url: SITE_URL,
         logo: {
           '@type': 'ImageObject',
+          '@id': `${SITE_URL}/#logo`,
           url: getAbsoluteUrl(SITE_CONFIG.logoPath),
+          contentUrl: getAbsoluteUrl(SITE_CONFIG.logoPath),
           width: SITE_CONFIG.logoWidth,
           height: SITE_CONFIG.logoHeight,
+          name: isAr ? 'شعار Oneverty الرسمي' : 'Oneverty official logo',
+          caption: isAr
+            ? 'الشعار الرسمي لشركة Oneverty التي أسسها وليد العجمي (Waleed Elagmy)'
+            : 'Official logo of Oneverty, founded by Waleed Elagmy',
         },
-        image: getAbsoluteUrl(SITE_CONFIG.logoPath),
+        image: { '@id': `${SITE_URL}/#logo` },
         description: orgDescription,
         founder: { '@id': SCHEMA_IDS.founder },
         sameAs: SOCIAL_PROFILES,
@@ -71,11 +77,17 @@ export function buildCoreEntityGraph(locale: Locale, services: ServiceItem[]) {
         description: founderDescription,
         image: {
           '@type': 'ImageObject',
+          '@id': `${SITE_URL}/#waleed-elagmy-photo`,
           url: getAbsoluteUrl(SITE_CONFIG.founder.photoPath),
+          contentUrl: getAbsoluteUrl(SITE_CONFIG.founder.photoPath),
           width: SITE_CONFIG.founder.photoWidth,
           height: SITE_CONFIG.founder.photoHeight,
+          name: isAr ? 'وليد العجمي (Waleed Elagmy)' : 'Waleed Elagmy',
+          caption: isAr
+            ? 'الصورة الرسمية لوليد العجمي (Waleed Elagmy)، المؤسس والرئيس التنفيذي لشركة Oneverty'
+            : 'Official photo of Waleed Elagmy, Founder & CEO of Oneverty',
         },
-        url: `${getAbsoluteUrl(getLocalizedPath('about', locale))}#waleed-elagmy`,
+        url: `${getAbsoluteUrl(getLocalizedPath('founders', locale))}#waleed-elagmy`,
         sameAs: [SITE_CONFIG.founder.linkedin],
         worksFor: { '@id': SCHEMA_IDS.organization },
         knowsAbout: SITE_CONFIG.founder.knowsAbout,
@@ -187,5 +199,24 @@ export function buildBreadcrumbSchema(items: BreadcrumbItem[]) {
       name: item.name,
       item: getAbsoluteUrl(item.path),
     })),
+  };
+}
+
+export function buildFoundersPageSchema(locale: Locale) {
+  const isAr = locale === 'ar';
+  const pageUrl = getAbsoluteUrl(getLocalizedPath('founders', locale));
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'ProfilePage',
+    '@id': `${pageUrl}#profile-page`,
+    url: pageUrl,
+    name: isAr
+      ? 'مؤسس Oneverty — وليد العجمي (Waleed Elagmy)'
+      : 'Oneverty Founder — Waleed Elagmy',
+    inLanguage: locale,
+    isPartOf: { '@id': SCHEMA_IDS.website },
+    about: { '@id': SCHEMA_IDS.organization },
+    mainEntity: { '@id': SCHEMA_IDS.founder },
+    primaryImageOfPage: { '@id': `${SITE_URL}/#waleed-elagmy-photo` },
   };
 }

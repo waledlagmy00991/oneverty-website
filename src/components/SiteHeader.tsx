@@ -174,7 +174,7 @@ export function SiteHeader({ locale, content, services }: SiteHeaderProps) {
         : 'Engineering ethos and sovereign AI mission',
     },
     {
-      href: `${aboutHref}#waleed-elagmy`,
+      href: `${getLocalizedPath('founders', locale)}#waleed-elagmy`,
       icon: UserCheck,
       title: isAr ? 'القيادة — وليد العجمي' : 'Leadership — Waleed Elagmy',
       subtitle: isAr
@@ -211,7 +211,7 @@ export function SiteHeader({ locale, content, services }: SiteHeaderProps) {
           >
             <Image
               src="/images/oneverty-mark.png"
-              alt=""
+              alt={isAr ? 'شعار Oneverty الرسمي' : 'Oneverty official logo'}
               width={439}
               height={236}
               className="h-[28px] w-auto object-contain"

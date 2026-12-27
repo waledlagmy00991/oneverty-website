@@ -95,6 +95,7 @@ export const ROUTES = [
   { key: 'home', en: '/', ar: '/ar', priority: 1.0, changeFrequency: 'weekly' as const },
   { key: 'services', en: '/services', ar: '/ar/services', priority: 0.95, changeFrequency: 'weekly' as const },
   { key: 'about', en: '/about', ar: '/ar/about', priority: 0.9, changeFrequency: 'monthly' as const },
+  { key: 'founders', en: '/founders', ar: '/ar/founders', priority: 0.9, changeFrequency: 'monthly' as const },
   { key: 'contact', en: '/contact', ar: '/ar/contact', priority: 0.85, changeFrequency: 'monthly' as const },
   { key: 'privacy', en: '/privacy-policy', ar: '/ar/privacy-policy', priority: 0.4, changeFrequency: 'yearly' as const },
   { key: 'terms', en: '/terms', ar: '/ar/terms', priority: 0.4, changeFrequency: 'yearly' as const },

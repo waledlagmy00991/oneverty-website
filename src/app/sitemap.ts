@@ -1,5 +1,5 @@
 import type { MetadataRoute } from 'next';
-import { ROUTES, SERVICE_SLUGS, getAbsoluteUrl, getServicePath } from '@/config/site';
+import { ROUTES, SERVICE_SLUGS, SITE_CONFIG, getAbsoluteUrl, getServicePath } from '@/config/site';
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const lastModified = new Date('2026-12-26T00:00:00.000Z');
@@ -9,11 +9,19 @@ export default function sitemap(): MetadataRoute.Sitemap {
     const enUrl = getAbsoluteUrl(route.en);
     const arUrl = getAbsoluteUrl(route.ar);
 
+    const routeImages =
+      route.key === 'founders'
+        ? [getAbsoluteUrl(SITE_CONFIG.founder.photoPath), getAbsoluteUrl(SITE_CONFIG.logoPath)]
+        : route.key === 'home' || route.key === 'about'
+          ? [getAbsoluteUrl(SITE_CONFIG.logoPath), getAbsoluteUrl('/images/oneverty-mark.png')]
+          : undefined;
+
     entries.push({
       url: enUrl,
       lastModified,
       changeFrequency: route.changeFrequency,
       priority: route.priority,
+      images: routeImages,
       alternates: {
         languages: {
           en: enUrl,
@@ -27,6 +35,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified,
       changeFrequency: route.changeFrequency,
       priority: Math.max(0.3, Number((route.priority - 0.05).toFixed(2))),
+      images: routeImages,
       alternates: {
         languages: {
           en: enUrl,

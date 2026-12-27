@@ -6,7 +6,6 @@ import { getContent } from '@/content';
 import { HeroRotatingHeadline } from '@/components/HeroRotatingHeadline';
 import { HeroNeuralCanvas } from '@/components/visuals/HeroNeuralCanvas';
 import { VisualBentoShowcase } from '@/components/VisualBentoShowcase';
-import { FounderSpotlight } from '@/components/FounderSpotlight';
 import { FaqSection } from '@/components/FaqSection';
 import { CtaBand } from '@/components/CtaBand';
 
@@ -171,9 +170,6 @@ export function HomeView({ locale }: HomeViewProps) {
           </div>
         </div>
       </section>
-
-      {/* 5. Leadership — Waleed Elagmy */}
-      <FounderSpotlight locale={locale} content={content.founder} showAboutLink />
 
       {/* 6. Minimal Airy FAQ (All SSR HTML + Verbatim FAQPage JSON-LD) */}
       <FaqSection locale={locale} content={content.faq} includeSchema />
