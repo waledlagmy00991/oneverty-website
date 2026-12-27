@@ -2,7 +2,7 @@ import type { MetadataRoute } from 'next';
 import { ROUTES, SERVICE_SLUGS, SITE_CONFIG, getAbsoluteUrl, getServicePath } from '@/config/site';
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const lastModified = new Date('2026-12-26T00:00:00.000Z');
+  const lastModified = new Date('2026-12-27T00:00:00.000Z');
   const entries: MetadataRoute.Sitemap = [];
 
   for (const route of ROUTES) {

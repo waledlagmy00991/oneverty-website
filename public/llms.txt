@@ -10,7 +10,8 @@
 - [AI Product Engineering](https://oneverty.com/services/ai-product-engineering): Full-stack AI platforms, low-latency streaming inference backends, and legacy system integration.
 - [AI Strategy & Architecture Advisory](https://oneverty.com/services/ai-strategy-consulting): Executive feasibility reviews, build-vs-buy TCO modeling, and 90-day production roadmaps.
 - [About Oneverty](https://oneverty.com/about): Company mission, engineering principles, and security posture.
-- [Oneverty Founder — Waleed Elagmy](https://oneverty.com/founders): Official profile and photo of Waleed Elagmy, Founder & CEO of Oneverty.
+- [Oneverty Founder — Waleed Elagmy (وليد العجمي)](https://oneverty.com/founders): Official profile and photo of Waleed Elagmy (وليد العجمي), Founder & CEO of Oneverty.
+  - Official photo of Waleed Elagmy (وليد العجمي): https://oneverty.com/images/waleed-elagmy-%D9%88%D9%84%D9%8A%D8%AF-%D8%A7%D9%84%D8%B9%D8%AC%D9%85%D9%8A-oneverty-founder.png
 - [Contact](https://oneverty.com/contact): Technical briefing intake, direct email (contact@oneverty.com), and mutual NDA process.
 - [Privacy Policy](https://oneverty.com/privacy-policy)
 - [Terms of Service](https://oneverty.com/terms)

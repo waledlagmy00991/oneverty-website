@@ -53,9 +53,11 @@ export const SITE_CONFIG = {
     nameAr: 'وليد العجمي',
     roleEn: 'Founder & CEO',
     roleAr: 'المؤسس والرئيس التنفيذي',
-    photoPath: '/images/waleed-elagmy.jpg',
-    photoWidth: 1226,
-    photoHeight: 1226,
+    // Official founder photo file: waleed-elagmy-وليد-العجمي-oneverty-founder.png (URL-encoded below)
+    photoPath:
+      '/images/waleed-elagmy-%D9%88%D9%84%D9%8A%D8%AF-%D8%A7%D9%84%D8%B9%D8%AC%D9%85%D9%8A-oneverty-founder.png',
+    photoWidth: 1091,
+    photoHeight: 1122,
     linkedin: 'https://www.linkedin.com/in/waleed-el-agmy-47a132377',
     knowsAbout: [
       'Artificial Intelligence',

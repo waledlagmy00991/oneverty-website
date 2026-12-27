@@ -70,7 +70,7 @@ export function buildCoreEntityGraph(locale: Locale, services: ServiceItem[]) {
         '@type': 'Person',
         '@id': SCHEMA_IDS.founder,
         name: SITE_CONFIG.founder.nameEn,
-        alternateName: SITE_CONFIG.founder.nameAr,
+        alternateName: [SITE_CONFIG.founder.nameAr, 'Waleed Elagmy — Oneverty', 'وليد العجمي — Oneverty'],
         jobTitle: isAr
           ? `${SITE_CONFIG.founder.roleAr} (${SITE_CONFIG.founder.roleEn})`
           : SITE_CONFIG.founder.roleEn,
@@ -82,10 +82,19 @@ export function buildCoreEntityGraph(locale: Locale, services: ServiceItem[]) {
           contentUrl: getAbsoluteUrl(SITE_CONFIG.founder.photoPath),
           width: SITE_CONFIG.founder.photoWidth,
           height: SITE_CONFIG.founder.photoHeight,
-          name: isAr ? 'وليد العجمي (Waleed Elagmy)' : 'Waleed Elagmy',
+          encodingFormat: 'image/png',
+          representativeOfPage: true,
+          name: 'Waleed Elagmy — وليد العجمي',
+          alternateName: isAr
+            ? 'Waleed Elagmy, Founder & CEO of Oneverty'
+            : 'وليد العجمي، مؤسس Oneverty',
           caption: isAr
             ? 'الصورة الرسمية لوليد العجمي (Waleed Elagmy)، المؤسس والرئيس التنفيذي لشركة Oneverty'
-            : 'Official photo of Waleed Elagmy, Founder & CEO of Oneverty',
+            : 'Official photo of Waleed Elagmy (وليد العجمي), Founder & CEO of Oneverty',
+          description: isAr
+            ? 'وليد العجمي (Waleed Elagmy) مؤسس شركة Oneverty لهندسة الذكاء الاصطناعي للمؤسسات ورئيسها التنفيذي.'
+            : 'Waleed Elagmy (وليد العجمي), Founder & CEO of Oneverty, the enterprise AI engineering company.',
+          about: { '@id': SCHEMA_IDS.founder },
         },
         url: `${getAbsoluteUrl(getLocalizedPath('founders', locale))}#waleed-elagmy`,
         sameAs: [SITE_CONFIG.founder.linkedin],

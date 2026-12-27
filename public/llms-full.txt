@@ -22,7 +22,8 @@ Oneverty is an enterprise artificial intelligence engineering company founded by
 - **Name:** Waleed Elagmy (Arabic: وليد العجمي)
 - **Role:** Founder & CEO, Oneverty
 - **Verified LinkedIn:** https://www.linkedin.com/in/waleed-el-agmy-47a132377
-- **Profile URL:** https://oneverty.com/about#waleed-elagmy
+- **Profile URL:** https://oneverty.com/founders#waleed-elagmy
+- **Official Photo:** https://oneverty.com/images/waleed-elagmy-%D9%88%D9%84%D9%8A%D8%AF-%D8%A7%D9%84%D8%B9%D8%AC%D9%85%D9%8A-oneverty-founder.png (Waleed Elagmy — وليد العجمي, Founder & CEO of Oneverty)
 - **Areas of Focus:** Custom AI & ML Systems, Domain LLMs & Permission-Aware RAG, Enterprise AI Automation & Agents, Zero-Trust Enterprise Software Architecture, Computer Vision & Edge AI, and Technical Strategy.
 
 ---

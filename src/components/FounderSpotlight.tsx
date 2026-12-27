@@ -38,11 +38,18 @@ export function FounderSpotlight({
               <div className="overflow-hidden rounded-3xl border border-[#E2E8F0] bg-[#F1F5F9]">
                 <Image
                   src={SITE_CONFIG.founder.photoPath}
-                  alt={`${SITE_CONFIG.founder.nameEn} — ${SITE_CONFIG.founder.roleEn}, ${SITE_CONFIG.companyName}`}
+                  alt={
+                    isAr
+                      ? `الصورة الرسمية لوليد العجمي (Waleed Elagmy) — المؤسس والرئيس التنفيذي لشركة Oneverty`
+                      : `Official photo of Waleed Elagmy (وليد العجمي) — Founder & CEO of Oneverty`
+                  }
+                  title="Waleed Elagmy — وليد العجمي, Founder & CEO of Oneverty"
                   width={SITE_CONFIG.founder.photoWidth}
                   height={SITE_CONFIG.founder.photoHeight}
+                  quality={100}
+                  priority
                   sizes="(max-width: 1024px) 100vw, 40vw"
-                  className="aspect-square w-full object-cover object-top"
+                  className="aspect-[1091/1122] w-full object-cover object-top"
                 />
               </div>
               <figcaption className="mt-5 flex flex-wrap items-center justify-between gap-4">

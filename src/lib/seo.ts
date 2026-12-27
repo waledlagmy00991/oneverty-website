@@ -16,6 +16,7 @@ interface PageMetadataOptions {
   title: string;
   description: string;
   keywords?: string[];
+  image?: { url: string; width: number; height: number; alt: string };
 }
 
 interface ServiceMetadataOptions {
@@ -33,6 +34,7 @@ function buildSharedMetadata({
   keywords,
   enUrl,
   arUrl,
+  image,
 }: {
   locale: Locale;
   title: string;
@@ -40,6 +42,7 @@ function buildSharedMetadata({
   keywords: string[];
   enUrl: string;
   arUrl: string;
+  image?: { url: string; width: number; height: number; alt: string };
 }): Metadata {
   const canonicalUrl = locale === 'ar' ? arUrl : enUrl;
 
@@ -77,14 +80,16 @@ function buildSharedMetadata({
       description,
       locale: locale === 'ar' ? 'ar_EG' : 'en_US',
       alternateLocale: locale === 'ar' ? ['en_US'] : ['ar_EG'],
-      images: [
-        {
-          url: `${SITE_URL}/opengraph-image`,
-          width: 1200,
-          height: 630,
-          alt: `${SITE_CONFIG.companyName} — ${title}`,
-        },
-      ],
+      images: image
+        ? [image]
+        : [
+            {
+              url: `${SITE_URL}/opengraph-image`,
+              width: 1200,
+              height: 630,
+              alt: `${SITE_CONFIG.companyName} — ${title}`,
+            },
+          ],
     },
     twitter: {
       card: 'summary_large_image',
@@ -92,7 +97,7 @@ function buildSharedMetadata({
       creator: '@Oneverty_1',
       title,
       description,
-      images: [`${SITE_URL}/opengraph-image`],
+      images: [image ? image.url : `${SITE_URL}/opengraph-image`],
     },
     robots: {
       index: true,
@@ -120,6 +125,7 @@ export function buildPageMetadata({
   title,
   description,
   keywords,
+  image,
 }: PageMetadataOptions): Metadata {
   const enUrl = getAbsoluteUrl(getLocalizedPath(routeKey, 'en'));
   const arUrl = getAbsoluteUrl(getLocalizedPath(routeKey, 'ar'));
@@ -158,6 +164,7 @@ export function buildPageMetadata({
     keywords: keywords ?? defaultKeywords,
     enUrl,
     arUrl,
+    image,
   });
 }
 
