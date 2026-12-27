@@ -3,6 +3,7 @@ import { getLocalizedPath, type Locale } from '@/config/site';
 import { getContent } from '@/content';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
 import { FounderSpotlight } from '@/components/FounderSpotlight';
+import { CoFounderSpotlight } from '@/components/CoFounderSpotlight';
 import { CtaBand } from '@/components/CtaBand';
 import { JsonLd } from '@/components/JsonLd';
 import { buildFoundersPageSchema } from '@/lib/schema';
@@ -26,7 +27,7 @@ export function FoundersView({ locale }: FoundersViewProps) {
             items={[
               { name: breadcrumbs.home, path: getLocalizedPath('home', locale) },
               {
-                name: isAr ? 'المؤسس' : 'Founder',
+                name: isAr ? 'المؤسسون' : 'Founders',
                 path: getLocalizedPath('founders', locale),
               },
             ]}
@@ -40,17 +41,19 @@ export function FoundersView({ locale }: FoundersViewProps) {
               }`}
             >
               {isAr
-                ? 'مؤسس Oneverty — وليد العجمي (Waleed Elagmy)'
-                : 'Oneverty Founder — Waleed Elagmy'}
+                ? 'مؤسسا Oneverty — وليد العجمي ويوسف مجدي النجار'
+                : 'Oneverty Founders — Waleed Elagmy & Youssef Magdy El Nagar'}
             </h1>
             <p className="mt-5 text-base leading-relaxed text-[#334155] sm:text-lg">
-              {content.founder.directAnswer}
+              {content.founder.directAnswer} {content.coFounder.directAnswer}
             </p>
           </div>
         </div>
       </section>
 
       <FounderSpotlight locale={locale} content={content.founder} showAboutLink />
+
+      <CoFounderSpotlight locale={locale} content={content.coFounder} />
 
       <CtaBand locale={locale} content={content.ctaBand} />
     </div>

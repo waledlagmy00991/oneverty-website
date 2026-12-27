@@ -7,9 +7,9 @@ import { FoundersView } from '@/components/views/FoundersView';
 export const metadata: Metadata = buildPageMetadata({
   routeKey: 'founders',
   locale: 'ar',
-  title: 'وليد العجمي (Waleed Elagmy) — مؤسس Oneverty ورئيسها التنفيذي',
+  title: 'مؤسسا Oneverty — وليد العجمي (Waleed Elagmy) ويوسف مجدي النجار (Youssef Magdy El Nagar)',
   description:
-    'وليد العجمي (Waleed Elagmy) هو المؤسس والرئيس التنفيذي لشركة Oneverty لهندسة الذكاء الاصطناعي للمؤسسات، المتخصصة في النماذج المخصصة والوكلاء الأذكياء وهندسة منتجات الذكاء الاصطناعي.',
+    'تعرف على مؤسسي Oneverty: وليد العجمي (Waleed Elagmy) المؤسس والرئيس التنفيذي، ويوسف مجدي النجار (Youssef Magdy El Nagar) الشريك المؤسس لشركة هندسة الذكاء الاصطناعي للمؤسسات المتخصصة في النماذج المخصصة والوكلاء الأذكياء وهندسة منتجات الذكاء الاصطناعي.',
   image: {
     url: getAbsoluteUrl(SITE_CONFIG.founder.photoPath),
     width: SITE_CONFIG.founder.photoWidth,

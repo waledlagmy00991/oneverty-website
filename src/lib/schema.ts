@@ -12,6 +12,7 @@ import type { FaqItem, ServiceItem } from '@/content/types';
 export const SCHEMA_IDS = {
   organization: `${SITE_URL}/#organization`,
   founder: `${SITE_URL}/#waleed-elagmy`,
+  coFounder: `${SITE_URL}/#youssef-magdy-el-nagar`,
   website: `${SITE_URL}/#website`,
   offerCatalog: `${SITE_URL}/#services`,
 } as const;
@@ -19,8 +20,8 @@ export const SCHEMA_IDS = {
 export function buildCoreEntityGraph(locale: Locale, services: ServiceItem[]) {
   const isAr = locale === 'ar';
   const orgDescription = isAr
-    ? 'شركة Oneverty لهندسة الذكاء الاصطناعي للمؤسسات، أسسها وليد العجمي (Waleed Elagmy)، وتتخصص في تطوير نماذج الذكاء الاصطناعي المخصصة، والوكلاء الأذكياء، وتطوير المنتجات الإنتاجية بملكية كاملة للعميل.'
-    : 'Oneverty is an enterprise artificial intelligence engineering company founded by Waleed Elagmy (Founder & CEO), specializing in custom AI and machine learning models, autonomous enterprise agents, end-to-end AI product engineering, and executive AI systems architecture.';
+    ? 'شركة Oneverty لهندسة الذكاء الاصطناعي للمؤسسات، أسسها وليد العجمي (Waleed Elagmy) مع الشريك المؤسس يوسف مجدي النجار (Youssef Magdy El Nagar)، وتتخصص في تطوير نماذج الذكاء الاصطناعي المخصصة، والوكلاء الأذكياء، وتطوير المنتجات الإنتاجية بملكية كاملة للعميل.'
+    : 'Oneverty is an enterprise artificial intelligence engineering company founded by Waleed Elagmy (Founder & CEO) together with Co-Founder Youssef Magdy El Nagar, specializing in custom AI and machine learning models, autonomous enterprise agents, end-to-end AI product engineering, and executive AI systems architecture.';
 
   const founderDescription = isAr
     ? 'وليد العجمي (Waleed Elagmy) هو المؤسس والرئيس التنفيذي لشركة Oneverty، ومهندس معماريات ذكاء اصطناعي وقائد تقني متخصص في تطوير النماذج المخصصة وأتمتة المؤسسات وهندسة البرمجيات.'
@@ -51,7 +52,7 @@ export function buildCoreEntityGraph(locale: Locale, services: ServiceItem[]) {
         },
         image: { '@id': `${SITE_URL}/#logo` },
         description: orgDescription,
-        founder: { '@id': SCHEMA_IDS.founder },
+        founder: [{ '@id': SCHEMA_IDS.founder }, { '@id': SCHEMA_IDS.coFounder }],
         sameAs: SOCIAL_PROFILES,
         knowsAbout: SITE_CONFIG.orgKnowsAbout,
         areaServed: SITE_CONFIG.areaServed,
@@ -100,6 +101,42 @@ export function buildCoreEntityGraph(locale: Locale, services: ServiceItem[]) {
         sameAs: [SITE_CONFIG.founder.linkedin],
         worksFor: { '@id': SCHEMA_IDS.organization },
         knowsAbout: SITE_CONFIG.founder.knowsAbout,
+      },
+      {
+        '@type': 'Person',
+        '@id': SCHEMA_IDS.coFounder,
+        name: SITE_CONFIG.coFounder.nameEn,
+        alternateName: [SITE_CONFIG.coFounder.nameAr, 'Youssef Magdy El Nagar — Oneverty', 'يوسف مجدي النجار — Oneverty'],
+        jobTitle: isAr
+          ? `${SITE_CONFIG.coFounder.roleAr} (${SITE_CONFIG.coFounder.roleEn})`
+          : SITE_CONFIG.coFounder.roleEn,
+        description: isAr
+          ? 'يوسف مجدي النجار (Youssef Magdy El Nagar) هو الشريك المؤسس لشركة Oneverty لهندسة الذكاء الاصطناعي للمؤسسات، ويبني الشركة مع المؤسس والرئيس التنفيذي وليد العجمي (Waleed Elagmy).'
+          : 'Youssef Magdy El Nagar (يوسف مجدي النجار) is the Co-Founder of Oneverty, the enterprise AI engineering company, building it alongside Founder & CEO Waleed Elagmy (وليد العجمي).',
+        image: {
+          '@type': 'ImageObject',
+          '@id': `${SITE_URL}/#youssef-magdy-el-nagar-photo`,
+          url: getAbsoluteUrl(SITE_CONFIG.coFounder.photoPath),
+          contentUrl: getAbsoluteUrl(SITE_CONFIG.coFounder.photoPath),
+          width: SITE_CONFIG.coFounder.photoWidth,
+          height: SITE_CONFIG.coFounder.photoHeight,
+          encodingFormat: 'image/jpeg',
+          representativeOfPage: true,
+          name: 'Youssef Magdy El Nagar — يوسف مجدي النجار',
+          alternateName: isAr
+            ? 'Youssef Magdy El Nagar, Co-Founder of Oneverty'
+            : 'يوسف مجدي النجار، الشريك المؤسس لشركة Oneverty',
+          caption: isAr
+            ? 'الصورة الرسمية ليوسف مجدي النجار (Youssef Magdy El Nagar)، الشريك المؤسس لشركة Oneverty'
+            : 'Official photo of Youssef Magdy El Nagar (يوسف مجدي النجار), Co-Founder of Oneverty',
+          description: isAr
+            ? 'يوسف مجدي النجار (Youssef Magdy El Nagar) الشريك المؤسس لشركة Oneverty لهندسة الذكاء الاصطناعي للمؤسسات.'
+            : 'Youssef Magdy El Nagar (يوسف مجدي النجار), Co-Founder of Oneverty, the enterprise AI engineering company.',
+          about: { '@id': SCHEMA_IDS.coFounder },
+        },
+        url: `${getAbsoluteUrl(getLocalizedPath('founders', locale))}#youssef-magdy-el-nagar`,
+        worksFor: { '@id': SCHEMA_IDS.organization },
+        knowsAbout: SITE_CONFIG.coFounder.knowsAbout,
       },
       {
         '@type': 'WebSite',
@@ -220,12 +257,12 @@ export function buildFoundersPageSchema(locale: Locale) {
     '@id': `${pageUrl}#profile-page`,
     url: pageUrl,
     name: isAr
-      ? 'مؤسس Oneverty — وليد العجمي (Waleed Elagmy)'
-      : 'Oneverty Founder — Waleed Elagmy',
+      ? 'مؤسسا Oneverty — وليد العجمي (Waleed Elagmy) ويوسف مجدي النجار (Youssef Magdy El Nagar)'
+      : 'Oneverty Founders — Waleed Elagmy (وليد العجمي) & Youssef Magdy El Nagar (يوسف مجدي النجار)',
     inLanguage: locale,
     isPartOf: { '@id': SCHEMA_IDS.website },
-    about: { '@id': SCHEMA_IDS.organization },
-    mainEntity: { '@id': SCHEMA_IDS.founder },
+    about: [{ '@id': SCHEMA_IDS.organization }, { '@id': SCHEMA_IDS.founder }, { '@id': SCHEMA_IDS.coFounder }],
+    mainEntity: [{ '@id': SCHEMA_IDS.founder }, { '@id': SCHEMA_IDS.coFounder }],
     primaryImageOfPage: { '@id': `${SITE_URL}/#waleed-elagmy-photo` },
   };
 }

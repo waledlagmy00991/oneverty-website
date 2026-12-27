@@ -174,6 +174,16 @@ export interface SiteContent {
     linkedinCta: string;
     aboutPageCta: string;
   };
+  coFounder: {
+    heading: string;
+    directAnswer: string;
+    bioParagraphs: string[];
+    visionQuote: string;
+    expertiseHeading: string;
+    expertiseAreas: string[];
+    linkedinCta: string;
+    aboutPageCta: string;
+  };
   faq: {
     heading: string;
     directAnswer: string;

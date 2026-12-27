@@ -11,7 +11,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
     const routeImages =
       route.key === 'founders'
-        ? [getAbsoluteUrl(SITE_CONFIG.founder.photoPath), getAbsoluteUrl(SITE_CONFIG.logoPath)]
+        ? [getAbsoluteUrl(SITE_CONFIG.founder.photoPath), getAbsoluteUrl(SITE_CONFIG.coFounder.photoPath), getAbsoluteUrl(SITE_CONFIG.logoPath)]
         : route.key === 'home' || route.key === 'about'
           ? [getAbsoluteUrl(SITE_CONFIG.logoPath), getAbsoluteUrl('/images/oneverty-mark.png')]
           : undefined;

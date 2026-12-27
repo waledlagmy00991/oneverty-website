@@ -604,6 +604,27 @@ export const enContent: SiteContent = {
     linkedinCta: 'Waleed Elagmy on LinkedIn',
     aboutPageCta: 'About Oneverty & leadership',
   },
+  coFounder: {
+    heading: 'Co-Founder',
+    directAnswer:
+      'Youssef Magdy El Nagar (يوسف مجدي النجار) is the Co-Founder of Oneverty, building the company alongside Founder & CEO Waleed Elagmy (وليد العجمي).',
+    bioParagraphs: [
+      'As Co-Founder of Oneverty, Youssef Magdy El Nagar works alongside Waleed Elagmy on turning enterprise AI ambition into dependable production systems that businesses can own and operate with confidence.',
+      'His focus is the discipline behind the build: clear systems, reliable execution, and technology that keeps delivering measurable value long after launch.',
+    ],
+    visionQuote:
+      'Great companies are built on trust, discipline, and systems that keep working long after launch day.',
+    expertiseHeading: 'Leadership & engineering focus',
+    expertiseAreas: [
+      'Enterprise AI Systems',
+      'AI Product Engineering',
+      'Business Systems & Automation',
+      'Enterprise Software Engineering',
+      'Technical Leadership',
+    ],
+    linkedinCta: 'Oneverty on LinkedIn',
+    aboutPageCta: 'About Oneverty & leadership',
+  },
   faq: {
     heading: 'Frequently asked questions',
     directAnswer:
@@ -619,7 +640,7 @@ export const enContent: SiteContent = {
       {
         question: 'Who founded Oneverty?',
         directAnswer:
-          'Oneverty was founded by Waleed Elagmy, who serves as Founder and CEO. Waleed Elagmy is an AI systems architect and engineering leader specializing in custom machine learning models, enterprise AI automation, and scalable software architecture.',
+          'Oneverty was founded by Waleed Elagmy (وليد العجمي), Founder & CEO, together with Co-Founder Youssef Magdy El Nagar (يوسف مجدي النجار). Waleed Elagmy is an AI systems architect and engineering leader specializing in custom machine learning models, enterprise AI automation, and scalable software architecture.',
         details:
           'Under his leadership, Oneverty holds every client engagement to measurable accuracy benchmarks, strict data isolation, and clean maintainable code. His verified profile is available at linkedin.com/in/waleed-el-agmy-47a132377.',
       },

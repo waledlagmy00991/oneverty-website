@@ -72,6 +72,24 @@ export const SITE_CONFIG = {
       'Enterprise Software Engineering',
     ],
   },
+  coFounder: {
+    nameEn: 'Youssef Magdy El Nagar',
+    nameAr: 'يوسف مجدي النجار',
+    roleEn: 'Co-Founder',
+    roleAr: 'الشريك المؤسس',
+    // Official co-founder photo file: youssef-magdy-el-nagar-يوسف-مجدي-النجار-oneverty-co-founder.jpg (URL-encoded below)
+    photoPath: '/images/youssef-magdy-el-nagar-%D9%8A%D9%88%D8%B3%D9%81-%D9%85%D8%AC%D8%AF%D9%8A-%D8%A7%D9%84%D9%86%D8%AC%D8%A7%D8%B1-oneverty-co-founder.jpg',
+    photoWidth: 1728,
+    photoHeight: 2258,
+    knowsAbout: [
+      'Artificial Intelligence',
+      'Enterprise AI Systems',
+      'AI Product Engineering',
+      'Enterprise Software Engineering',
+      'Business Systems & Automation',
+      'Technical Leadership',
+    ],
+  },
   social: {
     linkedin: 'https://www.linkedin.com/company/oneverty/',
     x: 'https://x.com/Oneverty_1',

@@ -7,9 +7,9 @@ import { FoundersView } from '@/components/views/FoundersView';
 export const metadata: Metadata = buildPageMetadata({
   routeKey: 'founders',
   locale: 'en',
-  title: 'Waleed Elagmy (وليد العجمي) — Founder & CEO of Oneverty',
+  title: 'Oneverty Founders — Waleed Elagmy (وليد العجمي) & Youssef Magdy El Nagar (يوسف مجدي النجار)',
   description:
-    'Waleed Elagmy (وليد العجمي) is the Founder & CEO of Oneverty, the enterprise AI engineering company specializing in custom AI models, autonomous agents, and AI product engineering.',
+    'Meet the Oneverty founders: Waleed Elagmy (وليد العجمي), Founder & CEO, and Youssef Magdy El Nagar (يوسف مجدي النجار), Co-Founder of the enterprise AI engineering company specializing in custom AI models, autonomous agents, and AI product engineering.',
   image: {
     url: getAbsoluteUrl(SITE_CONFIG.founder.photoPath),
     width: SITE_CONFIG.founder.photoWidth,

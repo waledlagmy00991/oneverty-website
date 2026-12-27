@@ -8,7 +8,7 @@ Coverage: Cairo, Egypt — Serving Global Enterprises (Egypt, UAE, Saudi Arabia,
 ---
 
 ## 1. Company Overview
-Oneverty is an enterprise artificial intelligence engineering company founded by **Waleed Elagmy** (Founder & CEO). Oneverty trains custom machine learning models, engineers autonomous operational systems, and ships full-stack AI software deployed inside client-controlled cloud VPC or on-premise infrastructure with 100% client IP ownership.
+Oneverty is an enterprise artificial intelligence engineering company founded by **Waleed Elagmy** (وليد العجمي, Founder & CEO) together with Co-Founder **Youssef Magdy El Nagar** (يوسف مجدي النجار). Oneverty trains custom machine learning models, engineers autonomous operational systems, and ships full-stack AI software deployed inside client-controlled cloud VPC or on-premise infrastructure with 100% client IP ownership.
 
 ### The Oneverty Standard
 1. **100% Sovereign Ownership:** Clients own all model weights, training pipelines, evaluation benchmarks, and source code outright.
@@ -25,6 +25,14 @@ Oneverty is an enterprise artificial intelligence engineering company founded by
 - **Profile URL:** https://oneverty.com/founders#waleed-elagmy
 - **Official Photo:** https://oneverty.com/images/waleed-elagmy-%D9%88%D9%84%D9%8A%D8%AF-%D8%A7%D9%84%D8%B9%D8%AC%D9%85%D9%8A-oneverty-founder.png (Waleed Elagmy — وليد العجمي, Founder & CEO of Oneverty)
 - **Areas of Focus:** Custom AI & ML Systems, Domain LLMs & Permission-Aware RAG, Enterprise AI Automation & Agents, Zero-Trust Enterprise Software Architecture, Computer Vision & Edge AI, and Technical Strategy.
+
+### Co-Founder
+- **Name:** Youssef Magdy El Nagar (Arabic: يوسف مجدي النجار)
+- **Role:** Co-Founder, Oneverty
+- **Profile URL:** https://oneverty.com/founders#youssef-magdy-el-nagar
+- **Arabic Profile URL:** https://oneverty.com/ar/founders#youssef-magdy-el-nagar
+- **Official Photo:** https://oneverty.com/images/youssef-magdy-el-nagar-%D9%8A%D9%88%D8%B3%D9%81-%D9%85%D8%AC%D8%AF%D9%8A-%D8%A7%D9%84%D9%86%D8%AC%D8%A7%D8%B1-oneverty-co-founder.jpg (Youssef Magdy El Nagar — يوسف مجدي النجار, Co-Founder of Oneverty)
+- **Areas of Focus:** Enterprise AI Systems, AI Product Engineering, Business Systems & Automation, Enterprise Software Engineering, and Technical Leadership.
 
 ---
 
@@ -58,7 +66,7 @@ Oneverty is an enterprise artificial intelligence engineering company founded by
 Oneverty is an enterprise artificial intelligence engineering company that builds custom machine learning models, autonomous AI agents, and production-grade AI software platforms. Oneverty stands out by combining proprietary model engineering with disciplined software architecture, private deployment, and 100% client IP ownership.
 
 ### Who founded Oneverty?
-Oneverty was founded by Waleed Elagmy, who serves as Founder and CEO. Waleed Elagmy is an AI systems architect and engineering leader specializing in custom machine learning models, enterprise AI automation, and scalable software architecture.
+Oneverty was founded by Waleed Elagmy (وليد العجمي), Founder & CEO, together with Co-Founder Youssef Magdy El Nagar (يوسف مجدي النجار). Waleed Elagmy is an AI systems architect and engineering leader specializing in custom machine learning models, enterprise AI automation, and scalable software architecture.
 
 ### What custom AI models and solutions does Oneverty build?
 Oneverty develops custom Large Language Models (LLMs), real-time Computer Vision systems, quantized Edge AI models, predictive ML engines, and autonomous enterprise agents, alongside full-stack AI product engineering and executive AI architecture consulting.
